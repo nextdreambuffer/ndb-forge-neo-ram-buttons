@@ -1,0 +1,4 @@
+# ndb-forge-neo-ram-buttons
+# Uses ONLY Forge's bundled stack (gradio + modules.scripts +
+# backend.memory_management + modules.sd_models + psutil, all already present).
+# Intentionally empty so it never fights Forge's pinned deps.
